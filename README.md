@@ -2,12 +2,19 @@
 
 Reusable agent workflow skills: compact units of operational knowledge — methodology plus the pitfalls that cost time to learn — that agents load on demand, so a lesson learned once applies everywhere.
 
-What's here (9 skills):
+The 9 public skills:
 
-- **software-development** — code review workflow, GitHub contributions, guardrail enforcement, repetition-detection guard, WSL→PowerShell interop, sub-agent delegation
-- **mlops** — local LLM serving on consumer GPUs (RTX 50-series)
-- **productivity** — job-search pipeline automation
-- **security** — inbound email provenance verification
+| Skill | What it does |
+| --- | --- |
+| code-review | Senior review: report, approval gate, then scoped PRs |
+| github-contribution | Rights check, fork, scoped PR, verify |
+| guardrail-enforcement | Enforce claimed invariants as mechanism, not prose or grep |
+| repetition-detection-guard | Handle repetition-detected stalls with hardcoded constants |
+| strata-sub-agent | Isolated sub-agent for big code work; orchestrator verifies output |
+| wsl-powershell-interop | WSL→PowerShell API calls and CredMgr secrets |
+| blackwell-local-inference | Local LLM serving on RTX 50-series (sm_120) |
+| job-pipeline | Job search: scan, queue, apply — human approval gates, never auto-submit |
+| inbound-email-provenance | Verify sender and claims before acting on email |
 
 Personal skills (prediction-market portfolio, fantasy-league tooling) are excluded; personal names/handles genericized.
 
