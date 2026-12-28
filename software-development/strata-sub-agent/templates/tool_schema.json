@@ -1,0 +1,18 @@
+{
+  "name": "delegate_sub_task",
+  "description": "Spawns an isolated 16k context sub-agent to handle heavy file refactoring, specific function generation, or detailed debugging tasks. Use this to avoid filling the primary orchestrator context.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "task": {
+        "type": "string",
+        "description": "Clear, explicit instructions for the sub-agent outlining exactly what to code, modify, or fix."
+      },
+      "code_context": {
+        "type": "string",
+        "description": "The literal code, file contents, or error logs relevant to the task."
+      }
+    },
+    "required": ["task"]
+  }
+}
